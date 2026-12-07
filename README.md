@@ -34,8 +34,8 @@ pdf-chatbot/
 ## Setup
 1. Clone the repo and open the folder:
    ```
-   git clone https://github.com/dhanushreekj/pdf-chatbot.git
-   cd pdf-chatbot
+   git clone https://github.com/dhanushreekj/StudyBot-AI-Powered-PDF-Chatbot.git
+   cd StudyBot-AI-Powered-PDF-Chatbot
    ```
 2. (Recommended) create a virtual environment:
    ```
